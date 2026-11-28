@@ -1,0 +1,142 @@
+{
+  "profile": {
+    "name": "Максим Владимирович",
+    "role": "Fullstack-разработчик",
+    "tagline": "5+ лет коммерческой разработки: интерфейсы на React, бэкенд на Node.js, AI-агенты, игровые прототипы и десктопные приложения.",
+    "facts": [
+      { "label": "Коммерческий опыт", "value": "5+ лет" },
+      { "label": "Fullstack", "value": "1+ год" },
+      { "label": "Возраст", "value": "28 лет" }
+    ],
+    "links": [
+      {
+        "id": "github",
+        "label": "GitHub",
+        "url": "https://github.com/BaltakMaksim",
+        "icon": "github"
+      },
+      {
+        "id": "vk",
+        "label": "Личная страница ВК",
+        "url": "https://vk.ru/maksim.baltak",
+        "icon": "vk"
+      },
+      {
+        "id": "vk-community",
+        "label": "Сообщество ВК",
+        "url": "https://vk.ru/club241634897",
+        "icon": "community"
+      }
+    ]
+  },
+  "skillGroups": [
+    {
+      "id": "frontend",
+      "title": "Frontend",
+      "description": "Основная зона ответственности: интерфейсы, архитектура и управление состоянием.",
+      "skills": [
+        { "id": "javascript", "name": "JavaScript", "level": 92, "levelLabel": "эксперт", "note": "Основной язык, 5+ лет коммерции" },
+        { "id": "typescript", "name": "TypeScript", "level": 90, "levelLabel": "эксперт", "note": "Основной язык в работе" },
+        { "id": "react", "name": "React", "level": 92, "levelLabel": "эксперт", "note": "Основной фреймворк" },
+        { "id": "vue", "name": "Vue", "level": 55, "levelLabel": "средне", "note": "Есть опыт работы" },
+        { "id": "rxjs", "name": "RxJS", "level": 80, "levelLabel": "уверенно", "note": "Реактивные потоки и сложная асинхронность" },
+        { "id": "redux", "name": "Redux / Redux Toolkit", "level": 85, "levelLabel": "уверенно" },
+        { "id": "zustand", "name": "Zustand", "level": 80, "levelLabel": "уверенно" },
+        { "id": "websocket-front", "name": "WebSocket", "level": 50, "levelLabel": "базово", "note": "Реальное время: чаты и уведомления" },
+        { "id": "microfrontends", "name": "Микрофронтенды", "level": 75, "levelLabel": "уверенно", "note": "Проектирование и сборка" },
+        { "id": "html-css", "name": "HTML / CSS", "level": 88, "levelLabel": "уверенно", "note": "CSS Modules, адаптивная вёрстка" }
+      ]
+    },
+    {
+      "id": "backend",
+      "title": "Backend",
+      "description": "Серверная разработка, API и работа с данными.",
+      "skills": [
+        { "id": "nodejs", "name": "Node.js", "level": 85, "levelLabel": "уверенно", "note": "Основная серверная платформа" },
+        { "id": "nestjs", "name": "NestJS", "level": 80, "levelLabel": "уверенно", "note": "Полноценный чат на WebSocket" },
+        { "id": "express", "name": "Express", "level": 82, "levelLabel": "уверенно" },
+        { "id": "fastify", "name": "Fastify", "level": 40, "levelLabel": "базово" },
+        { "id": "postgresql", "name": "PostgreSQL", "level": 75, "levelLabel": "уверенно" },
+        { "id": "mysql", "name": "MySQL", "level": 70, "levelLabel": "уверенно" },
+        { "id": "mongodb", "name": "MongoDB", "level": 60, "levelLabel": "средне" },
+        { "id": "redis", "name": "Redis", "level": 65, "levelLabel": "средне", "note": "Кеширование" },
+        { "id": "rest", "name": "REST API", "level": 85, "levelLabel": "уверенно" }
+      ]
+    },
+    {
+      "id": "devops",
+      "title": "DevOps и инфраструктура",
+      "description": "Развёртывание и эксплуатация проектов на собственных VPS.",
+      "skills": [
+        { "id": "docker", "name": "Docker", "level": 55, "levelLabel": "средне" },
+        { "id": "cicd", "name": "CI/CD", "level": 65, "levelLabel": "средне", "note": "Настройка пайплайнов" },
+        { "id": "nginx", "name": "Nginx", "level": 55, "levelLabel": "средне", "note": "Несколько проектов на одном порту" },
+        { "id": "linux", "name": "Linux / Ubuntu", "level": 55, "levelLabel": "средне" },
+        { "id": "vps", "name": "VPS", "level": 55, "levelLabel": "средне" },
+        { "id": "git", "name": "Git", "level": 85, "levelLabel": "уверенно" }
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI / ML",
+      "description": "Локальные модели, агенты и практические эксперименты.",
+      "skills": [
+        { "id": "python", "name": "Python", "level": 60, "levelLabel": "средне", "note": "Скрипты и сервисы" },
+        { "id": "llm", "name": "LLM / Llama", "level": 65, "levelLabel": "средне", "note": "Развёртывание локальных моделей" },
+        { "id": "agents", "name": "AI-агенты", "level": 65, "levelLabel": "средне", "note": "Агенты с компьютерным зрением" },
+        { "id": "pytorch", "name": "PyTorch", "level": 50, "levelLabel": "базово", "note": "Дообучение моделей" },
+        { "id": "vector-db", "name": "Векторные БД", "level": 40, "levelLabel": "базово", "note": "Поиск по смыслу" },
+        { "id": "computer-vision", "name": "Компьютерное зрение", "level": 55, "levelLabel": "средне", "note": "Распознавание поведения животных" }
+      ]
+    },
+    {
+      "id": "mobile-desktop",
+      "title": "Мобильная и десктопная разработка",
+      "description": "Кроссплатформенные приложения и десктоп на JavaScript.",
+      "skills": [
+        { "id": "react-native", "name": "React Native", "level": 40, "levelLabel": "базово" },
+        { "id": "expo", "name": "Expo", "level": 40, "levelLabel": "базово" },
+        { "id": "electron", "name": "Electron", "level": 40, "levelLabel": "базово", "note": "Десктопные приложения на JS" }
+      ]
+    },
+    {
+      "id": "gamedev",
+      "title": "GameDev",
+      "description": "Изучаю движки и делаю прототипы.",
+      "skills": [
+        { "id": "unreal", "name": "Unreal Engine 5", "level": 50, "levelLabel": "базово", "note": "Игровой проект для десктопа" },
+        { "id": "unity", "name": "Unity", "level": 40, "levelLabel": "базово" },
+        { "id": "cpp", "name": "C++", "level": 40, "levelLabel": "базово" },
+        { "id": "csharp", "name": "C#", "level": 55, "levelLabel": "средне" }
+      ]
+    },
+    {
+      "id": "other-languages",
+      "title": "Другие языки",
+      "description": "Опыт за пределами основного стека.",
+      "skills": [
+        { "id": "java-spring", "name": "Java / Spring", "level": 55, "levelLabel": "средне", "note": "Изучал, писал бэкенд" },
+        { "id": "php-laravel", "name": "PHP / Laravel", "level": 55, "levelLabel": "средне", "note": "Опыт в прошлом" }
+      ]
+    }
+  ],
+  "projects": [
+    {
+      "id": "drone-racer",
+      "title": "Drone Racer",
+      "description": "Гонки на дронах на время. Игровой прототип на Unreal Engine 5: трасса, таймер, управление дроном. Ниже — короткий геймплейный клип из сообщества.",
+      "tags": ["Unreal Engine 5", "GameDev", "Геймплей"],
+      "embed": {
+        "src": "https://vk.ru/clip_ext.php?oid=-241634897&id=456239045",
+        "title": "Drone Racer — геймплей",
+        "width": 363,
+        "height": 714
+      }
+    }
+  ],
+  "channel": {
+    "title": "Сообщество ВК",
+    "description": "Там выходят новости проектов, эксперименты и геймплейные клипы.",
+    "url": "https://vk.ru/club241634897"
+  }
+}
